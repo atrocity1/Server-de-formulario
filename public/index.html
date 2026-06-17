@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário POST Exemplo</title>
+    <style>
+        /* Um estilo básico apenas para não ficar feio */
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        .form-group { margin-bottom: 15px; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input[type="text"], input[type="email"] { width: 300px; padding: 8px; }
+        button { padding: 10px 15px; background-color: #007BFF; color: white; border: none; cursor: pointer; }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+
+    <h2>Cadastro de Usuário</h2>
+
+    <form>
+        <div class="form-group">
+            <label for="user">Nome:</label>
+            <input type="text" id="user" name="user" required placeholder="user">
+        </div>
+
+        <div class="form-group">
+            <label for="pass">pass</label>
+            <input type="password" id="pass" name="pass" required placeholder="pass">
+        </div>
+
+        <button type="submit" onclick="checkar(event)">Enviar Dados</button>
+        <p id="p"></p>
+        <button type="button" onclick="remama()">Pegar dado</button>
+        <script src="source.js"></script>
+    </form>
+    </body>
+</html>
